@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SensorApp/SensorApp.vcxproj" Id="de365e02-ef60-4894-ade7-f13dcd661e33" />
+  <Project Path="WorkshopTest/WorkshopTest.vcxproj" Id="22b4c2bb-b9ed-4c4e-ab7d-bdb53370f280" />
+</Solution>
